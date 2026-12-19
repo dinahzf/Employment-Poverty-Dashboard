@@ -23,6 +23,7 @@ provinces changed from 2019 to 2023, and where policy attention is needed most.
 - **Jobs, unemployment, and layoffs concentrate on Java:** The maps for all three categories are darkest across Java's provinces, pointing to where labor policy has the widest reach.
 - **Low unemployment does not mean low poverty:** Papua's unemployment rate is just 3.49%, yet 26.03% of its population (915,150 people) lives in poverty, so employment and poverty need to be read together.
 
-## Presentation Slide
+## Project Files
+- [Full paper (PDF)](report/Employment-Poverty-in-Indonesia-paper.pdf)
+- [Live dashboard](https://public.tableau.com/app/profile/valen.karina/viz/KesejahteraandiPersimpanganKetenagakerjaandanKemiskinandiIndonesia/Ketenagakerjaan)
 [Live dashboard](https://public.tableau.com/app/profile/valen.karina/viz/KesejahteraandiPersimpanganKetenagakerjaandanKemiskinandiIndonesia/Ketenagakerjaan)
-[Full slides (PDF)](report/deskripsi-karya.pdf)
