@@ -26,4 +26,3 @@ provinces changed from 2019 to 2023, and where policy attention is needed most.
 ## Project Files
 - [Full paper (PDF)](report/Employment-Poverty-in-Indonesia-paper.pdf)
 - [Live dashboard](https://public.tableau.com/app/profile/valen.karina/viz/KesejahteraandiPersimpanganKetenagakerjaandanKemiskinandiIndonesia/Ketenagakerjaan)
-[Live dashboard](https://public.tableau.com/app/profile/valen.karina/viz/KesejahteraandiPersimpanganKetenagakerjaandanKemiskinandiIndonesia/Ketenagakerjaan)
